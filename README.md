@@ -98,7 +98,7 @@ Diseño y construyo un ecosistema de proyectos donde se mezclan:
   - Llevar **Prank Brawlers / Brawn Legends** a prototipo jugable estable.
   - Convertir **ARGUS + narradores (KPI/Insight)** en productos listos para clientes reales.
   - Conectar los **hubs sociales** con las apps de juego y trading.
-
+  - Consolidar el **bot XAU/USD** (Orochi) en entorno real.
 Si quieres ver código, empieza por los repos de:
 - `xauusd-trend-weaver`
 - `argus-ai-integration`
